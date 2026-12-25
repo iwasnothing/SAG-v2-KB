@@ -1,0 +1,29 @@
+[package]
+name = "sag-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+anydoc.workspace = true
+async-trait.workspace = true
+chrono.workspace = true
+dirs.workspace = true
+htmd.workspace = true
+jieba-rs.workspace = true
+once_cell.workspace = true
+regex.workspace = true
+reqwest.workspace = true
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+unicode-normalization.workspace = true
+uuid.workspace = true
+walkdir.workspace = true
+
+[dev-dependencies]
+tempfile = "3.13"

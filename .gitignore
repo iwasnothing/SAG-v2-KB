@@ -1,0 +1,6 @@
+/target
+/data
+/sample_corpus
+*.db
+*.db-shm
+*.db-wal
